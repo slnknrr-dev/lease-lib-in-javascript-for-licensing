@@ -1,0 +1,25 @@
+{
+  "name": "lease-lib",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Licenses leased to a device: hybrid Ed25519 + ML-DSA-65 signed leases, X-Wing wrapped module keys, online and offline renewal. Reference implementation.",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./src/index.ts",
+  "files": ["src", "vectors", "LEASE_SPEC.md", "LICENSE"],
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "vectors": "bun tools/vectors.ts"
+  },
+  "dependencies": {
+    "@noble/ciphers": "2.4.0",
+    "@noble/curves": "2.4.0",
+    "@noble/hashes": "2.4.0",
+    "@noble/post-quantum": "0.7.1"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.5",
+    "typescript": "5.9.3"
+  }
+}
