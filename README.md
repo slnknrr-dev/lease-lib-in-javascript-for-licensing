@@ -16,6 +16,8 @@ This is the reference implementation in TypeScript (Bun, noble). The format is i
 A lease with two modules is about 7 KB: most of it is the ML-DSA-65 signature (3 309 bytes), the X-Wing device key (1 216)
 and one X-Wing ciphertext per module (1 120).
 
+Implementations checked against these vectors: [Rust](https://github.com/slnknrr-dev/lease-lib-in-rust-for-licensing) and [Zig](https://github.com/slnknrr-dev/lease-lib-in-zig-for-licensing) (Zig 0.17 on `std`; branch `zig-0.14` with its own ML-DSA-65, X-Wing and a fixed ML-KEM-768). Both are clients: issuing, challenges and offline replies are here.
+
 ## Use
 
 ```ts
